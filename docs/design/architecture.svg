@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="624" viewBox="0 0 1120 624" role="img" aria-labelledby="title desc">
+  <title id="title">Архитектура клиентского прототипа EduAdapt</title>
+  <desc id="desc">React Router открывает главную страницу, экран входа и два кабинета. Под каждым маршрутом перечислены экраны прототипа.</desc>
+  <rect width="1120" height="624" rx="24" fill="#f1f5f9"/>
+  <g font-family="Arial, sans-serif" fill="#172b43">
+    <text x="40" y="51" font-size="32" font-weight="700">Архитектура EduAdapt</text>
+    <text x="40" y="81" font-size="19" fill="#41566f">Клиентский прототип · EDU-ARCH</text>
+    <rect x="370" y="108" width="380" height="85" rx="14" fill="#173653"/>
+    <text x="560" y="142" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">React-приложение в браузере</text>
+    <text x="560" y="170" text-anchor="middle" font-size="18" fill="#d7e8f8">App.jsx · React Router</text>
+    <path d="M560 193v29 M160 250v-28h800v28 M426 222v28 M694 222v28" fill="none" stroke="#627f9d" stroke-width="2.5"/>
+    <g fill="#fff" stroke="#b4c5d8" stroke-width="1.5">
+      <rect x="38" y="250" width="244" height="278" rx="14"/>
+      <rect x="304" y="250" width="244" height="278" rx="14"/>
+      <rect x="572" y="250" width="244" height="278" rx="14"/>
+      <rect x="838" y="250" width="244" height="278" rx="14"/>
+    </g>
+    <g fill="#e6eff8">
+      <rect x="50" y="262" width="220" height="34" rx="8"/>
+      <rect x="316" y="262" width="220" height="34" rx="8"/>
+      <rect x="584" y="262" width="220" height="34" rx="8"/>
+      <rect x="850" y="262" width="220" height="34" rx="8"/>
+    </g>
+    <g font-family="Consolas, monospace" font-size="18" fill="#174a77">
+      <text x="62" y="285">/</text>
+      <text x="328" y="285">/authorization</text>
+      <text x="596" y="285">/user</text>
+      <text x="862" y="285">/admin</text>
+    </g>
+    <g font-size="20" font-weight="700">
+      <text x="54" y="329">Главная страница</text>
+      <text x="320" y="329">Демонстрационный</text><text x="320" y="354">вход</text>
+      <text x="588" y="329">Кабинет</text><text x="588" y="354">обучающегося</text>
+      <text x="854" y="329">Кабинет</text><text x="854" y="354">администратора</text>
+    </g>
+    <g font-size="17" fill="#41566f">
+      <text x="54" y="389">Описание платформы</text><text x="54" y="416">и переход к входу</text>
+      <text x="320" y="389">Формы входа и</text><text x="320" y="416">регистрации</text>
+      <text x="320" y="455">Переходы в /user</text><text x="320" y="482">и /admin</text>
+      <text x="588" y="389">Ввод и выбор файла</text><text x="588" y="416">Результат и подсказки</text>
+      <text x="588" y="443">Словарь и упражнения</text><text x="588" y="470">Профиль</text>
+      <text x="854" y="389">Ввод и результат</text><text x="854" y="416">Словарь и упражнения</text><text x="854" y="443">Профиль</text>
+    </g>
+    <text x="40" y="567" font-size="17" fill="#41566f">Линии связывают маршрутизатор с четырьмя страницами. Названия внутри карточек — экраны и действия.</text>
+    <text x="40" y="594" font-size="17" fill="#41566f">Проверка прав и обработка файлов запланированы в бэклоге.</text>
+  </g>
+</svg>
